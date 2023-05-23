@@ -5,7 +5,7 @@
 |SI.NO|Name|SRN|Mobile.No.|Photo|
 |-----|----|---|----------|-----|
 |1|SHOBHA R.|02FE22BEC090|7676950914|![Shobha img](https://github.com/D-Div-2023/D_12/assets/133734715/1a47ee55-52c0-4a57-95e2-7515be2ee3aa)|
-|2|DILIPSINGH R.|02FE22BCS035|9731231886|![WhatsApp Image 2023-05-23 at 01 46 35](https://github.com/D-Div-2023/D_12/assets/131357781/175d7edd-99ef-42e6-b8af-c64be022ea9f)|
+|2|DILIPSINGH R.|02FE22BCS035|9731231886|![WhatsApp Image 2023-05-23 at 01 46 35](https://github.com/D-Div-2023/D_12/assets/131357781/9f5f8a7f-e524-4b88-94aa-32b2713b7771)|
 |3|HRITHIK S.|02FE22BCS035|8754989101||
 |4|AMARESH K.|02FE22BCS044|7019759829|![Amaresh Kulkarni](https://github.com/D-Div-2023/D_12/assets/133734715/f015d910-021b-4f78-bbdb-f19ec821e0ec)|
 
