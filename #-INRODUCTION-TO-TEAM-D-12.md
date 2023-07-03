@@ -2,7 +2,7 @@
 |PROF. KIRAN HUBLI| ![Kiran sir01](https://github.com/D-Div-2023/D_12/assets/133734715/432e0b54-94fc-407d-893b-3e4487b800c2)|
 |-----------------|---------------------------------------------------------------------------------------------------------|
 
-|SI.NO|Name|SRN|Mobile.No.|Branch|Address|Hobbies|Photo|
+|SL.NO|Name|SRN|Mobile.No.|Branch|Address|Hobbies|Photo|
 |-----|----|---|----------|------|-------|-------|-----|
 |1|SHOBHA R.|02FE22BEC090|7676950914|Electronics and Communication|Sadashiv Nagar Belagavi|Reading News Paper|![Shobha img](https://github.com/D-Div-2023/D_12/assets/133734715/1a47ee55-52c0-4a57-95e2-7515be2ee3aa)|
 |2|DILIPSINGH R.|02FE22BCS035|9731231886|Computer Science|Shashtri Nagar Belagavi|Football|![Dilip img](https://github.com/D-Div-2023/D_12/assets/133734715/0c68e60b-6154-4ce1-be28-f4eb18d810b4)|
